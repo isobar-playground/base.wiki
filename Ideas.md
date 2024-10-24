@@ -5,6 +5,7 @@
 
 * Search Engine with Solr/Elasticsearch
 * https://www.drupal.org/project/seckit
+* https://www.drupal.org/project/social_auth
 
 * https://www.blazemeter.com/ for performance tests
 * Queue management
