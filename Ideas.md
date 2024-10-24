@@ -3,6 +3,10 @@
   * https://www.drupal.org/project/mailsystem
   * https://www.drupal.org/project/mimemail
 
+* S3/Azure Blob Storage file support
+  * https://www.drupal.org/project/s3fs
+  * https://www.drupal.org/project/az_blob_fs
+
 * Cache with Redis or Memcache
   * https://www.drupal.org/project/redis
   * https://www.drupal.org/project/memcache
