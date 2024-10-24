@@ -15,6 +15,7 @@
 * https://www.drupal.org/project/social_auth
 
 * https://www.drupal.org/project/schema_metatag
+* https://www.drupal.org/project/ultimate_cron
 
 * https://www.blazemeter.com/ for performance tests
 
