@@ -4,6 +4,7 @@
   * https://www.drupal.org/project/mimemail
 
 * Search Engine with Solr/Elasticsearch
+* https://www.drupal.org/project/seckit
 
 * https://www.blazemeter.com/ for performance tests
 * Queue management
