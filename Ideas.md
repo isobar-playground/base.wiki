@@ -4,16 +4,18 @@
   * https://www.drupal.org/project/mimemail
 
 * Cache with Redis or Memcache
- * https://www.drupal.org/project/redis
- * https://www.drupal.org/project/memcache
+  * https://www.drupal.org/project/redis
+  * https://www.drupal.org/project/memcache
 
 * Cache warmer for better CDN performance https://www.drupal.org/project/warmer
 
 * Search Engine with Solr/Elasticsearch
+
 * https://www.drupal.org/project/seckit
 * https://www.drupal.org/project/social_auth
 
 * https://www.blazemeter.com/ for performance tests
+
 * Queue management
   * https://www.drupal.org/project/queue_mail
   * https://www.drupal.org/project/advancedqueue
