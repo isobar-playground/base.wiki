@@ -24,3 +24,5 @@
   * https://www.drupal.org/project/advancedqueue
 
 * Docs generated with [MkDocs](https://www.mkdocs.org/)
+
+* Modules from Drupal CMS https://www.drupal.org/about/starshot/blog/drupal-cms-base-recipe-update-for-initial-release
