@@ -3,12 +3,11 @@
   * https://www.drupal.org/project/mailsystem
   * https://www.drupal.org/project/mimemail
 
-Cache with Redis or Memcache
-- https://www.drupal.org/project/redis
-- https://www.drupal.org/project/memcache
+* Cache with Redis or Memcache
+ * https://www.drupal.org/project/redis
+ * https://www.drupal.org/project/memcache
 
-Cache warmer for better CDN performance
-- https://www.drupal.org/project/warmer
+* Cache warmer for better CDN performance https://www.drupal.org/project/warmer
 
 * Search Engine with Solr/Elasticsearch
 * https://www.drupal.org/project/seckit
