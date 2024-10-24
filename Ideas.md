@@ -14,6 +14,8 @@
 * https://www.drupal.org/project/seckit
 * https://www.drupal.org/project/social_auth
 
+* https://www.drupal.org/project/schema_metatag
+
 * https://www.blazemeter.com/ for performance tests
 
 * Queue management
