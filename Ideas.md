@@ -3,6 +3,8 @@
   * https://www.drupal.org/project/mailsystem
   * https://www.drupal.org/project/mimemail
 
+* Search Engine with Solr/Elasticsearch
+
 * https://www.blazemeter.com/ for performance tests
 * Queue management
   * https://www.drupal.org/project/queue_mail
