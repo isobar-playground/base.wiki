@@ -30,3 +30,11 @@
 * Docs generated with [MkDocs](https://www.mkdocs.org/)
 
 * Modules from Drupal CMS https://www.drupal.org/about/starshot/blog/drupal-cms-base-recipe-update-for-initial-release
+
+* Cypress tests
+
+* Lighthouse performance tests after deployment on staging and production
+
+* Fast BURP test in CI/CD
+
+* WAF for Drupal Apache/Nginx configuration
