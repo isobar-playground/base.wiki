@@ -27,6 +27,10 @@
   * https://www.drupal.org/project/queue_mail
   * https://www.drupal.org/project/advancedqueue
 
+* Integragion with different analytics services (GA)
+
+* Cookie Consent
+
 * Docs generated with [MkDocs](https://www.mkdocs.org/)
 
 * Modules from Drupal CMS https://www.drupal.org/about/starshot/blog/drupal-cms-base-recipe-update-for-initial-release
