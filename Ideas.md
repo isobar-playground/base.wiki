@@ -6,6 +6,7 @@
 * S3/Azure Blob Storage file support
   * https://www.drupal.org/project/s3fs
   * https://www.drupal.org/project/s3fs_cors
+  * https://www.drupal.org/project/media_remote_hls
   * https://www.drupal.org/project/az_blob_fs
 
 * Cache with Redis or Memcache
