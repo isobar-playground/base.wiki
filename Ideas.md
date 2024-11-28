@@ -1,17 +1,17 @@
 * SMTP and HTML mail
-  * https://www.drupal.org/project/smtp
-  * https://www.drupal.org/project/mailsystem
-  * https://www.drupal.org/project/mimemail
+  * ~~https://www.drupal.org/project/smtp~~
+  * ~~https://www.drupal.org/project/mailsystem~~
+  * ~~https://www.drupal.org/project/mimemail~~
 
 * S3/Azure Blob Storage file support
-  * https://www.drupal.org/project/s3fs
+  * ~~https://www.drupal.org/project/s3fs~~
   * https://www.drupal.org/project/s3fs_cors
   * https://www.drupal.org/project/media_remote_hls
   * https://www.drupal.org/project/az_blob_fs
 
 * Cache with Redis or Memcache
   * https://www.drupal.org/project/redis
-  * https://www.drupal.org/project/memcache
+  * ~~https://www.drupal.org/project/memcache~~
 
 * Cache warmer for better CDN performance https://www.drupal.org/project/warmer
 
@@ -26,9 +26,8 @@
 * https://www.blazemeter.com/ for performance tests
 
 * Queue management
-  * https://www.drupal.org/project/queue_mail
-  * https://www.drupal.org/project/advancedqueue
-
+  * ~~https://www.drupal.org/project/queue_mail~~
+  
 * Integragion with different analytics services (GA)
 
 * Cookie Consent
