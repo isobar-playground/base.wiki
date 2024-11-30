@@ -1,3 +1,6 @@
+* https://www.drupal.org/project/easy_breadcrumb
+* https://www.drupal.org/project/image_style_warmer
+
 * SMTP and HTML mail
   * ~~https://www.drupal.org/project/smtp~~
   * ~~https://www.drupal.org/project/mailsystem~~
