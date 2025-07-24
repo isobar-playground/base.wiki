@@ -1,3 +1,4 @@
+* https://www.drupal.org/project/content_templates - do implementacji
 * https://www.drupal.org/project/easy_breadcrumb
 * https://www.drupal.org/project/image_style_warmer
 
